@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Credentials — NEVER commit these
+kaggle.json
+*.json.bak
+secrets/
+.env.*
+
+# Trained model binaries (large files — stored on Google Drive)
+*.pt
+*.pth
+*.pkl
+*.joblib
+xgb_aml_model.json
+
+# Data files (stored on Google Drive)
+*.csv
+*.parquet
+*.jsonl
+data/raw/
+data/processed/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Power BI
+*.pbix
+*.pbids
